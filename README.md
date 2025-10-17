@@ -1,18 +1,20 @@
-## Getting Started
+# Desafio POO - Corretora Imobiliária
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto em Java desenvolvido para praticar os conceitos de Programação Orientada a Objetos ().
 
-## Folder Structure
+## Objetivo
+Criar um sistema de aluguel de imóveis aplicando:
+- Abstração  
+- Herança  
+- Polimorfismo  
+- Encapsulamento  
 
-The workspace contains two folders by default, where:
+## Estrutura do Projeto
+- Imovel - classe abstrata base  
+- Casa e Apartamento - herdam de Imovel  
+- Proprietario - classe de composição (ligada ao imóvel)  
+- Main - menu interativo no console
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Tecnologias Usadas
+- Java 17+  
+- VSCode
